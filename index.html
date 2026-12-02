@@ -131,7 +131,30 @@
     ul.rozet-liste li:hover {
       background-color: #1b365d;
       color: white;
+
+      .hedef-liste {
+        list-style: none;
+        padding-left: 0;
+        margin-top: 8px;
+        margin-bottom: 16px;
     }
+
+    .hedef-liste li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 8px;
+      color: #333333;
+      line-height: 1.5;
+    }
+
+    .hedef-liste li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #1b365d;
+      font-weight: bold;
+    }
+      
     </style>
 </head>
 <body>
@@ -157,7 +180,7 @@
 
   <h2>Hedeflerim</h2>
 
-  <ul class="rozet-liste">
+  <ul class="hedef-liste">
     <li>HTML, CSS ve JavaScript öğrenmek</li>
     <li>Yazılım alanında kendimi geliştirmek</li>
     <li>Gerçek projeler geliştirerek deneyim kazanmak</li>
