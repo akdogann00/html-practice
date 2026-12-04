@@ -69,8 +69,6 @@
       outline-offset: 2px;
     }
 
-    .buton:focus
-
     .buton {
       display: inline-block;
       background-color: #1b365d;
@@ -228,17 +226,15 @@
           flex-direction: column;
         }
 
-       .link-grubu .buton {
-        width: 100%;
-        box-sizing: border-box;
-        text-align: center;
-       }
-      
-        .buton {
+       .link-grubu .buton,
+       .buton {
         width: 100%;
         box-sizing: border-box;
         text-align: center;
         margin-right: 0;
+       }
+      
+
         }
     }
     </style>
@@ -303,17 +299,20 @@
   </ul>
  
   <h2>Bağlantılarım</h2>
-
+  <div class="link-grubu">
   <a class="buton" href="https://github.com/akdogann00">Github Profilim</a>
   <a class="buton" href="https://www.linkedin.com/in/abdullah-ka%C4%9Fan-do%C4%9Fan-ab642143a/?isSelfProfile=true">Linkedin Profilim</a>
-
-  <h2>Diğer Linkler</h2>
+  </div>
     
+  <h2>Diğer Linkler</h2>
+  <div class="link-grubu">
   <a class="buton buton-ikincil" href="projelerim.html">Projelerim</a>
   <a class="buton buton-ikincil" href="resimsergisi.html">Resim Sergisi</a>
   <a class="buton buton-ikincil" href="about.html">Bu Site Hakkında</a>
-
+  </div>
+    
   <hr>
+    
   <div class="alt-bilgi">
   <p>2026 Abdullah Kağan Doğan</p>
   <p>Bu site HTML ve CSS öğrenmek için oluşturulmuştur</p>
